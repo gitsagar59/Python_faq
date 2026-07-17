@@ -1,0 +1,58 @@
+[
+  {
+    "question": "What is Python programming language?",
+    "keywords": [
+      "python",
+      "programming",
+      "language",
+      "code",
+      "development"
+    ],
+    "answer": "Python is a high-level, interpreted programming language known for its simple syntax, readability, and wide usage in web development, data science, AI, and automation."
+  },
+  {
+    "question": "What are the features of Python?",
+    "keywords": [
+      "python",
+      "features",
+      "simple",
+      "open-source",
+      "portable"
+    ],
+    "answer": "Python features include easy-to-read syntax, open-source availability, portability, extensive libraries, object-oriented programming support, and strong community support."
+  },
+  {
+    "question": "What are Python data types?",
+    "keywords": [
+      "python",
+      "data",
+      "types",
+      "integer",
+      "string",
+      "list"
+    ],
+    "answer": "Python data types include integers, floats, strings, lists, tuples, dictionaries, sets, and boolean values used to store different kinds of data."
+  },
+  {
+    "question": "What is a Python function?",
+    "keywords": [
+      "python",
+      "function",
+      "code",
+      "reuse",
+      "def"
+    ],
+    "answer": "A Python function is a reusable block of code designed to perform a specific task. Functions are created using the 'def' keyword."
+  },
+  {
+    "question": "What are Python libraries?",
+    "keywords": [
+      "python",
+      "libraries",
+      "modules",
+      "packages",
+      "numpy"
+    ],
+    "answer": "Python libraries are collections of pre-written code that help developers perform tasks easily, such as data analysis, machine learning, web development, and automation."
+  }
+]

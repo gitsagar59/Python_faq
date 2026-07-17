@@ -1,0 +1,57 @@
+[
+  {
+    "question": "What is Artificial Intelligence (AI)?",
+    "keywords": [
+      "artificial",
+      "intelligence",
+      "ai",
+      "machine",
+      "learning"
+    ],
+    "answer": "Artificial Intelligence (AI) is the field of computer science focused on creating systems that can perform tasks requiring human-like intelligence, such as learning, reasoning, and decision-making."
+  },
+  {
+    "question": "What are the main types of Artificial Intelligence?",
+    "keywords": [
+      "types",
+      "ai",
+      "narrow",
+      "general",
+      "super"
+    ],
+    "answer": "The main types of Artificial Intelligence are Narrow AI, which performs specific tasks, General AI, which aims to replicate human intelligence, and Super AI, which exceeds human intelligence."
+  },
+  {
+    "question": "How does Artificial Intelligence work?",
+    "keywords": [
+      "ai",
+      "work",
+      "data",
+      "algorithms",
+      "models"
+    ],
+    "answer": "Artificial Intelligence works by using data, algorithms, and computational models to identify patterns, learn from information, and make predictions or decisions."
+  },
+  {
+    "question": "What are the applications of Artificial Intelligence?",
+    "keywords": [
+      "applications",
+      "ai",
+      "healthcare",
+      "automation",
+      "robots"
+    ],
+    "answer": "Artificial Intelligence is used in healthcare, robotics, self-driving cars, virtual assistants, recommendation systems, finance, and many other fields."
+  },
+  {
+    "question": "What are the benefits of Artificial Intelligence?",
+    "keywords": [
+      "benefits",
+      "ai",
+      "automation",
+      "accuracy",
+      "efficiency"
+    ],
+    "answer": "Artificial Intelligence improves efficiency, automates repetitive tasks, increases accuracy, provides data-driven insights, and helps solve complex problems."
+  }
+]

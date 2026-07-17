@@ -1,0 +1,57 @@
+[
+  {
+    "question": "What is Machine Learning (ML)?",
+    "keywords": [
+      "machine",
+      "learning",
+      "ml",
+      "data",
+      "algorithms"
+    ],
+    "answer": "Machine Learning is a branch of Artificial Intelligence that enables computers to learn from data and improve their performance without being explicitly programmed."
+  },
+  {
+    "question": "What are the types of Machine Learning?",
+    "keywords": [
+      "machine",
+      "learning",
+      "types",
+      "supervised",
+      "unsupervised"
+    ],
+    "answer": "The main types of Machine Learning are supervised learning, unsupervised learning, and reinforcement learning, each using different approaches to learn from data."
+  },
+  {
+    "question": "How does Machine Learning work?",
+    "keywords": [
+      "machine",
+      "learning",
+      "training",
+      "data",
+      "model"
+    ],
+    "answer": "Machine Learning works by training algorithms on data, allowing models to identify patterns and make predictions or decisions based on new information."
+  },
+  {
+    "question": "What are Machine Learning algorithms?",
+    "keywords": [
+      "machine",
+      "learning",
+      "algorithms",
+      "decision",
+      "tree"
+    ],
+    "answer": "Machine Learning algorithms are methods used to train models, including decision trees, linear regression, neural networks, support vector machines, and clustering algorithms."
+  },
+  {
+    "question": "What are the applications of Machine Learning?",
+    "keywords": [
+      "machine",
+      "learning",
+      "applications",
+      "prediction",
+      "automation"
+    ],
+    "answer": "Machine Learning is applied in recommendation systems, fraud detection, image recognition, speech processing, healthcare analysis, and predictive analytics."
+  }
+]
